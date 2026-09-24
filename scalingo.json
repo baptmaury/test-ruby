@@ -7,7 +7,7 @@
   "stack": "scalingo-26",
   "addons": [
     {
-      "plan": "mongodb:starter"
+      "plan": "postgresql:starter"
     }
   ]
 }
